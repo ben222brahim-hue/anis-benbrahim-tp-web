@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Anis Benbrahim – CV</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <nav aria-label="Navigation principale">
+      <ul>
+        <li><a href="#formation">Formation</a></li>
+        <li><a href="#experience">Expériences</a></li>
+        <li><a href="#competences">Compétences</a></li>
+        <li><a href="#projets">Projets</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button id="theme-toggle" type="button">Mode sombre</button>
+    </nav>
+    <div class="hero">
+      <img src="images/photo.svg" alt="Portrait de Anis Benbrahim" width="140" height="140">
+      <div>
+        <h1>Anis Benbrahim</h1>
+        <p>Étudiant en Business Computing, à la recherche d'un stage en analyse de données et systèmes d'information.</p>
+      </div>
+    </div>
+  </header>
+  <main>
+    <section id="formation">
+      <h2>Formation</h2>
+      <article><h3>Licence Business Computing (Business Information Systems)</h3><p>ESEN, Université de la Manouba – depuis 2025</p></article>
+      <article><h3>Baccalauréat Économie et Gestion</h3><p>2024–2025, mention Assez bien</p></article>
+    </section>
+    <section id="experience">
+      <h2>Expériences et stages</h2>
+      <article><h3>Stage d'analyse de données / systèmes d'information</h3><p>Recherche en cours.</p></article>
+    </section>
+    <section id="competences">
+      <h2>Compétences</h2>
+      <ul class="skills">
+        <li><span>Python</span><div class="bar"><div class="fill" data-level="70"></div></div></li>
+        <li><span>SQL (Oracle)</span><div class="bar"><div class="fill" data-level="70"></div></div></li>
+        <li><span>HTML / CSS / JavaScript</span><div class="bar"><div class="fill" data-level="65"></div></div></li>
+        <li><span>Excel / Power BI</span><div class="bar"><div class="fill" data-level="75"></div></div></li>
+        <li><span>Java / C</span><div class="bar"><div class="fill" data-level="55"></div></div></li>
+      </ul>
+      <p>Langues : arabe (maternelle), français (courant), anglais (courant).</p>
+    </section>
+    <section id="projets">
+      <h2>Projets</h2>
+      <div class="grid">
+        <article><h3>Tableaux de bord Power BI</h3><p>Analyse et visualisation de données.</p></article>
+        <article><h3>Analyses Excel</h3><p>Modèles de données et analyse SWOT.</p></article>
+        <article><h3>Mini-projets web</h3><p>Restaurant, To-Do List, convertisseur, jeu.</p></article>
+      </div>
+    </section>
+    <section id="contact">
+      <h2>Contact</h2>
+      <form id="contact-form" novalidate>
+        <label for="nom">Nom</label>
+        <input id="nom" name="nom" type="text" autocomplete="name">
+        <label for="email">E-mail</label>
+        <input id="email" name="email" type="email" autocomplete="email">
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="4"></textarea>
+        <p id="form-status" role="status"></p>
+        <button type="submit">Envoyer</button>
+      </form>
+    </section>
+  </main>
+  <footer><p>© 2026 Anis Benbrahim</p></footer>
+  <button id="to-top" type="button" aria-label="Retour en haut" hidden>↑</button>
+</body>
+</html>

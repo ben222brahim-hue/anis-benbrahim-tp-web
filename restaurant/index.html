@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dar Zitouna – Restaurant tunisien</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <header>
+    <a class="logo" href="#accueil">Dar Zitouna</a>
+    <button id="menu-btn" type="button" aria-expanded="false" aria-controls="menu">☰</button>
+    <nav aria-label="Navigation principale">
+      <ul id="menu">
+        <li><a href="#accueil">Accueil</a></li>
+        <li><a href="#carte">La carte</a></li>
+        <li><a href="#apropos">À propos</a></li>
+        <li><a href="#reservation">Réservation</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <section id="accueil" class="hero">
+      <h1>Cuisine tunisienne traditionnelle</h1>
+      <p>Des recettes de famille, préparées chaque jour avec des produits frais.</p>
+    </section>
+    <section id="carte">
+      <h2>La carte</h2>
+      <div class="plats">
+        <article><div class="img" role="img" aria-label="Illustration d'un couscous">🍲</div><h3>Couscous à l'agneau</h3><p>Semoule, légumes de saison.</p><p class="prix">22 TND</p></article>
+        <article><div class="img" role="img" aria-label="Illustration d'une brik">🥟</div><h3>Brik à l'œuf</h3><p>Croustillante, thon et câpres.</p><p class="prix">6 TND</p></article>
+        <article><div class="img" role="img" aria-label="Illustration d'un tajine">🍳</div><h3>Tajine tunisien</h3><p>Poulet, fromage et persil.</p><p class="prix">15 TND</p></article>
+        <article><div class="img" role="img" aria-label="Illustration d'une salade">🥗</div><h3>Salade méchouia</h3><p>Poivrons et tomates grillés.</p><p class="prix">8 TND</p></article>
+        <article><div class="img" role="img" aria-label="Illustration d'un poisson">🐟</div><h3>Poisson grillé</h3><p>Pêche du jour, citron.</p><p class="prix">28 TND</p></article>
+        <article><div class="img" role="img" aria-label="Illustration d'un dessert">🍯</div><h3>Makroudh au miel</h3><p>Pâtisserie aux dattes.</p><p class="prix">5 TND</p></article>
+      </div>
+    </section>
+    <section id="apropos">
+      <h2>À propos</h2>
+      <p>Dar Zitouna est un restaurant imaginaire créé pour ce TP. Il met à l'honneur la cuisine tunisienne dans une ambiance chaleureuse.</p>
+    </section>
+    <section id="reservation">
+      <h2>Réservation</h2>
+      <form id="resa-form" novalidate>
+        <label for="nom">Nom</label>
+        <input id="nom" type="text" autocomplete="name">
+        <label for="date">Date</label>
+        <input id="date" type="date">
+        <label for="personnes">Nombre de personnes</label>
+        <input id="personnes" type="number" min="1" max="20" value="2">
+        <p id="resa-status" role="status"></p>
+        <button type="submit">Réserver</button>
+      </form>
+    </section>
+  </main>
+  <footer>
+    <p>Horaires : 12h–15h et 19h–23h, tous les jours sauf lundi.</p>
+    <p>12 rue de la Médina, Tunis – Tél. 71 000 000</p>
+  </footer>
+</body>
+</html>
